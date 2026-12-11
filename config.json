@@ -1,0 +1,7 @@
+{
+  "provider": "google_ai_studio",
+  "model": "gemini-2.5-flash",
+  "daily_call_budget": 50,
+  "tracking_directory": ".mlflow",
+  "seed": 42
+}

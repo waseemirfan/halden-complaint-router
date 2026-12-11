@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "halden-complaint-router"
+version = "0.1.0"
+description = "POC comparison of classical and LLM complaint desk routers."
+requires-python = ">=3.12,<3.14"
+dependencies = [
+  "pandas>=2.2,<4",
+  "scikit-learn>=1.5,<2",
+  "mlflow>=2.18,<4",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
